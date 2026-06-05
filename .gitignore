@@ -1,0 +1,11 @@
+﻿# Build output
+*.xpi
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

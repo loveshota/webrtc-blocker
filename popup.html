@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>WebRTC Blocker</title>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="icons/icon48.png" alt="WebRTC Blocker" class="header-icon" width="32" height="32">
+      <h1 class="header-title">WebRTC Blocker</h1>
+    </header>
+
+    <div class="toggle-row">
+      <span class="toggle-label">Blocking</span>
+      <label class="switch">
+        <input type="checkbox" id="toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="whitelist-section">
+      <h2 class="section-title">Domain Whitelist</h2>
+
+      <div class="add-domain-row">
+        <input
+          type="text"
+          id="domain-input"
+          class="domain-input"
+          placeholder="example.com"
+          autocomplete="off"
+        >
+        <button id="add-btn" class="add-btn">Add</button>
+      </div>
+
+      <div id="error-msg" class="error-msg hidden"></div>
+
+      <ul id="domain-list" class="domain-list"></ul>
+
+      <p id="empty-msg" class="empty-msg hidden">No domains whitelisted.</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
